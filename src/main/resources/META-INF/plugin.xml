@@ -1,0 +1,21 @@
+<idea-plugin>
+    <id>dev.sample.modrinthplugin</id>
+    <name>Modrinth Library Integration Sample</name>
+    <vendor>Sample Project</vendor>
+    <description><![CDATA[
+        A minimal IntelliJ Platform plugin demonstrating the Modrinth Kotlin SDK
+        and RemoteZip helper libraries as Gradle composite builds.
+    ]]></description>
+
+    <depends>com.intellij.modules.platform</depends>
+
+    <actions>
+        <action
+            id="dev.sample.modrinthplugin.InspectLibraries"
+            class="dev.sample.modrinthplugin.InspectLibrariesAction"
+            text="Inspect Modrinth and Remote ZIP"
+            description="Demonstrates both included helper libraries">
+            <add-to-group group-id="ToolsMenu" anchor="last"/>
+        </action>
+    </actions>
+</idea-plugin>
